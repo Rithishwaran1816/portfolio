@@ -37,7 +37,7 @@ const infoBadges = [
   {
     icon: Zap,
     label: "VENTURE",
-    value: "Founder @ Apex Labs",
+    value: "Founder @ Zyphora Creations",
     color: "pink",
   },
   {
@@ -129,7 +129,7 @@ export const HeroSection: React.FC = () => {
             <TerminalHUD label="SYSTEM" value="INITIALIZED" status="online" />
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-100 dark:bg-violet-950/40 border border-violet-300 dark:border-violet-500/30 text-violet-700 dark:text-violet-300 font-mono text-[11px] uppercase tracking-wider">
               <Sparkles className="w-3 h-3 text-violet-600 dark:text-violet-400" />
-              <span>FOUNDER @ APEX LABS</span>
+              <span>FOUNDER @ ZYPHORA CREATIONS</span>
             </div>
           </div>
 
@@ -191,7 +191,7 @@ export const HeroSection: React.FC = () => {
                 VENTURE
               </span>
               <span className="text-xs sm:text-sm font-bold text-cyan-700 dark:text-cyan-300">
-                APEX LABS
+                ZYPHORA CREATIONS
               </span>
             </div>
             <div>
