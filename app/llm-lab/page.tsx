@@ -100,7 +100,7 @@ export default function LLMLabPage() {
               START A CONVERSATION
             </Button3D>
             <Button3D href="/apex-labs" variant="secondary" size="md">
-              EXPLORE APEX LABS
+              EXPLORE ZYPHORA CREATIONS
             </Button3D>
           </div>
         </div>

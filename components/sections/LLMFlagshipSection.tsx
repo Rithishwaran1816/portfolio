@@ -147,6 +147,7 @@ export const LLMFlagshipSection: React.FC = () => {
 
               {/* CTA to Dedicated LLM Lab */}
               <div className="pt-2">
+                <div className="flex flex-col gap-3">
                 <Button3D
                   href="/llm-lab"
                   variant="primary"
@@ -156,6 +157,13 @@ export const LLMFlagshipSection: React.FC = () => {
                 >
                   ENTER THE DEDICATED LLM LAB
                 </Button3D>
+                <Link
+                  href="/projects/llm-from-scratch"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-violet-300 dark:border-violet-500/30 px-4 py-3 text-[11px] font-mono font-bold tracking-wider text-violet-700 dark:text-violet-300 transition-colors hover:bg-violet-50 dark:hover:bg-violet-950/30"
+                >
+                  VIEW ENGINEERING CASE FILE <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
               </div>
             </div>
           </div>
