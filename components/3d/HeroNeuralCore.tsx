@@ -252,7 +252,6 @@ export const HeroNeuralCore: React.FC = () => {
       stopAnimation();
       window.removeEventListener("mousemove", onPointerMove);
       window.removeEventListener("resize", onResize);
-      cancelAnimationFrame(animationFrameId);
       if (container && renderer.domElement) {
         container.removeChild(renderer.domElement);
       }
