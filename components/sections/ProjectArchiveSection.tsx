@@ -34,6 +34,23 @@ export const ProjectArchiveSection: React.FC = () => {
           <AgriTrustInteractiveCard />
           <AquaGuardInteractiveCard />
           <MentoringAppInteractiveCard />
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+            {[
+              { href: "/projects/agritrust", label: "OPEN AGRITRUST CASE FILE", number: "02" },
+              { href: "/projects/aquaguard", label: "OPEN AQUAGUARD CASE FILE", number: "03" },
+              { href: "/projects/mentoring-app", label: "OPEN MENTORING CASE FILE", number: "04" },
+            ].map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200 dark:border-white/10 bg-white/70 dark:bg-white/[0.025] px-4 py-3 font-mono text-[10px] sm:text-xs tracking-wide text-slate-700 dark:text-neutral-300 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:text-cyan-700 dark:hover:text-cyan-300"
+              >
+                <span><span className="mr-2 text-cyan-600 dark:text-cyan-400">{item.number} //</span>{item.label}</span>
+                <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">↗</span>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>
