@@ -14,7 +14,7 @@ const NAV_ITEMS = [
   { label: "LLM LAB", href: "/llm-lab", badge: "01" },
   { label: "TECH", href: "/#tech" },
   { label: "ABOUT", href: "/about" },
-  { label: "APEX LABS", href: "/apex-labs", highlight: true },
+  { label: "ZYPHORA", href: "/apex-labs", highlight: true },
   { label: "CONTACT", href: "/contact" },
 ];
 
@@ -188,7 +188,7 @@ export const Navbar: React.FC = () => {
             <div className="pt-3 border-t border-slate-200 dark:border-white/10 mt-2 flex flex-col gap-2 text-xs font-mono text-slate-500 dark:text-neutral-400">
               <div className="flex justify-between">
                 <span>FOUNDER:</span>
-                <span className="text-slate-900 dark:text-white font-bold">APEX LABS</span>
+                <span className="text-slate-900 dark:text-white font-bold">ZYPHORA CREATIONS</span>
               </div>
               <div className="flex justify-between">
                 <span>FOCUS:</span>
