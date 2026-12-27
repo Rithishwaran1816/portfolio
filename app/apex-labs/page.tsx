@@ -139,7 +139,7 @@ export default function ApexLabsPage() {
               <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 flex flex-col gap-1">
                 <span className="text-[10px] text-cyan-600 dark:text-cyan-400 font-bold uppercase">ZYPHORA CREATIONS</span>
                 <a
-                  href="https://www.instagram.com/apex_.labs?igsi=MXF3bXpvYTExemxpaA=="
+                  href="https://www.instagram.com/zyphora_creations?igsi=MXF3bXpvYTExemxpaA=="
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-900 dark:text-white font-bold hover:text-pink-500 flex items-center gap-1.5 transition-colors"
