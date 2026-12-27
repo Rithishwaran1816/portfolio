@@ -9,7 +9,7 @@ import { ApexPreviewSection } from "@/components/sections/ApexPreviewSection";
 export const metadata = {
   title: "RITHISHWARAN — DIGITAL UNIVERSE | AI, LLMs & Full Stack Engineering",
   description:
-    "Explore the digital laboratory of Rithishwaran. Featuring Building My Own LLM, AgriTrust, AquaGuard, Mentoring Platform, Tech Universe, and Apex Labs.",
+    "Explore the digital laboratory of Rithishwaran. Featuring Building My Own LLM, AgriTrust, AquaGuard, Mentoring Platform, Tech Universe, and Zyphora Creations.",
 };
 
 export default function HomePage() {
