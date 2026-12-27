@@ -15,8 +15,8 @@ export const FloatingApexContact: React.FC = () => {
     setIsOpen(!isOpen);
   };
 
-  const APEX_WHATSAPP_URL =
-    "https://wa.me/919514278272?text=Hello%20Rithishwaran%20%2F%20Apex%20Labs!%20I'd%20like%20to%20discuss%20a%20new%20project%20or%20digital%20solution.";
+  const ZYPHORA_WHATSAPP_URL =
+    "https://wa.me/919514278272?text=Hello%20Rithishwaran%20%2F%20Zyphora%20Creations!%20I'd%20like%20to%20discuss%20a%20new%20project%20or%20digital%20solution.";
 
   return (
     <div className="fixed bottom-20 right-6 z-40 flex flex-col items-end">
@@ -34,7 +34,7 @@ export const FloatingApexContact: React.FC = () => {
               <div className="flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
                 <span className="text-xs font-mono font-bold tracking-wider text-cyan-700 dark:text-cyan-300">
-                  APEX LABS // CLIENT DESK
+                  ZYPHORA CREATIONS // CLIENT DESK
                 </span>
               </div>
               <button
@@ -69,7 +69,7 @@ export const FloatingApexContact: React.FC = () => {
             <div className="flex flex-col gap-2 pt-2 border-t border-slate-200 dark:border-cyan-500/20">
               {/* WhatsApp direct for Apex */}
               <a
-                href={APEX_WHATSAPP_URL}
+                href={ZYPHORA_WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => sound.playClick()}
@@ -89,7 +89,7 @@ export const FloatingApexContact: React.FC = () => {
 
               {/* Instagram */}
               <a
-                href="https://www.instagram.com/apex_.labs?igsi=MXF3bXpvYTExemxpaA=="
+                href="https://www.instagram.com/zyphora_creations/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => sound.playClick()}
@@ -101,7 +101,7 @@ export const FloatingApexContact: React.FC = () => {
                     <span className="text-[10px] text-pink-700 dark:text-pink-300 uppercase tracking-widest font-mono font-bold">
                       OFFICIAL INSTAGRAM
                     </span>
-                    <span className="text-xs font-bold">@apex_.labs</span>
+                    <span className="text-xs font-bold">@zyphora_creations</span>
                   </div>
                 </div>
                 <ArrowUpRight className="w-4 h-4 text-pink-600 dark:text-pink-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -129,7 +129,7 @@ export const FloatingApexContact: React.FC = () => {
         className="group flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-white dark:bg-[#0E1520] border border-cyan-400/60 dark:border-cyan-400/40 text-cyan-800 dark:text-cyan-300 font-mono text-[11px] tracking-wider uppercase font-bold shadow-lg hover:border-cyan-500 transition-all hover:scale-105 active:scale-95 cursor-pointer"
       >
         <Sparkles className="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400 group-hover:rotate-45 transition-transform" />
-        <span>WORK WITH APEX →</span>
+        <span>WORK WITH ZYPHORA →</span>
       </button>
     </div>
   );
