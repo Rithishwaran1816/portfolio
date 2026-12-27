@@ -37,12 +37,12 @@ export const ApexPreviewSection: React.FC = () => {
               </div>
 
               <h2 className="text-4xl sm:text-6xl font-black text-slate-900 dark:text-white tracking-tight uppercase leading-[1.05]">
-                APEX LABS. <br />
+                ZYPHORA CREATIONS. <br />
                 <span className="text-gradient-cyan">BUILDING FOR REAL IDEAS.</span>
               </h2>
 
               <p className="text-slate-600 dark:text-neutral-300 text-sm sm:text-base font-light leading-relaxed max-w-xl">
-                Apex Labs is a digital technology initiative focused on transforming ideas into modern websites, intelligent chatbots, machine learning projects, digital business solutions, and engaging social media experiences.
+                Zyphora Creations is a digital technology studio focused on transforming ideas into modern websites, intelligent chatbots, machine learning projects, digital business solutions, and engaging social media experiences.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -52,18 +52,18 @@ export const ApexPreviewSection: React.FC = () => {
                   size="md"
                   icon={<ArrowRight className="w-4 h-4" />}
                 >
-                  EXPLORE APEX LABS
+                  EXPLORE ZYPHORA
                 </Button3D>
 
                 <a
-                  href="https://www.instagram.com/apex_.labs?igsi=MXF3bXpvYTExemxpaA=="
+                  href="https://www.instagram.com/zyphora_creations/"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => sound.playClick()}
                   className="px-5 py-3 rounded-xl bg-slate-100 dark:bg-white/5 border border-pink-300 dark:border-pink-500/30 hover:border-pink-500 text-pink-700 dark:text-pink-300 font-mono text-xs uppercase tracking-wider flex items-center gap-2 transition-all hover:bg-pink-50 dark:hover:bg-pink-950/20 font-bold"
                 >
                   <Icons.Instagram className="w-4 h-4 text-pink-600 dark:text-pink-400" />
-                  <span>@apex_.labs</span>
+                  <span>@zyphora_creations</span>
                 </a>
               </div>
             </div>

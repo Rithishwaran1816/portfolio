@@ -17,7 +17,7 @@ interface Profile3DCardProps {
 
 export const Profile3DCard: React.FC<Profile3DCardProps> = ({
   className = "",
-  badgeText = "FOUNDER @ APEX LABS",
+  badgeText = "FOUNDER @ ZYPHORA CREATIONS",
   subTitle = "RITHISHWARAN",
   showInstagram = true,
   compact = false,

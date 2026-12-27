@@ -8,9 +8,9 @@ import { Icons } from "@/components/ui/Icons";
 import Link from "next/link";
 
 export const metadata = {
-  title: "APEX LABS — Digital Technology & Intelligent Solutions Initiative",
+  title: "Zyphora Creations — Digital Solutions & Creative Technology",
   description:
-    "Apex Labs transforms ideas into modern websites, intelligent chatbots, machine learning systems, digital business tools, and social media experiences.",
+    "Zyphora Creations builds websites, chatbots, mobile apps, automations, and creative digital solutions.",
 };
 
 export default function ApexLabsPage() {
@@ -41,24 +41,24 @@ export default function ApexLabsPage() {
             </div>
 
             <h1 className="text-4xl sm:text-6xl font-black text-slate-900 dark:text-white tracking-tight uppercase leading-[1.04]">
-              APEX LABS. <br />
+              ZYPHORA CREATIONS. <br />
               <span className="text-gradient-cyan">BUILDING DIGITAL SOLUTIONS FOR REAL IDEAS.</span>
             </h1>
 
             <p className="text-slate-600 dark:text-neutral-300 text-base sm:text-lg font-light leading-relaxed">
-              Apex Labs is a digital technology initiative focused on transforming ambitious ideas into modern websites, intelligent chatbots, machine learning projects, digital solutions, and engaging social media experiences.
+              Zyphora Creations turns ideas into practical digital products through web development, app development, chatbot creation, automation, and creative technology.
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
             <a
-              href="https://www.instagram.com/apex_.labs?igsi=MXF3bXpvYTExemxpaA=="
+              href="https://www.instagram.com/zyphora_creations/"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-3.5 rounded-xl bg-pink-100 dark:bg-pink-950/40 border border-pink-300 dark:border-pink-500/40 text-pink-800 dark:text-pink-200 font-mono text-xs uppercase tracking-wider flex items-center gap-2 hover:bg-pink-200 dark:hover:bg-pink-900/40 transition-all shadow-sm font-bold"
             >
               <Icons.Instagram className="w-4 h-4 text-pink-600 dark:text-pink-400" />
-              <span>@apex_.labs ON INSTAGRAM</span>
+              <span>@zyphora_creations ON INSTAGRAM</span>
             </a>
 
             <Button3D
@@ -92,7 +92,7 @@ export default function ApexLabsPage() {
               FULL CYCLE DELIVERY
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight uppercase">
-              INTERACTIVE APEX ECOSYSTEM
+              INTERACTIVE ZYPHORA ECOSYSTEM
             </h2>
           </div>
           <ApexEcosystemGraph />
@@ -118,7 +118,7 @@ export default function ApexLabsPage() {
                 MEET THE FOUNDER — RITHISHWARAN
               </h2>
               <p className="text-slate-600 dark:text-neutral-300 text-sm sm:text-base font-light leading-relaxed">
-                &quot;Apex Labs was founded on a singular principle: to bridge the gap between high-level technological ideas and tangible, production-grade digital software. Every client product we engineer combines modern full-stack web standards with intelligent AI systems and robust data pipelines.&quot;
+                &quot;Zyphora Creations exists to turn ideas into useful digital experiences. We combine web and app development, automation, chatbots, and creative technology to build practical solutions for real needs.&quot;
               </p>
             </div>
 
@@ -137,15 +137,15 @@ export default function ApexLabsPage() {
               </div>
 
               <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 flex flex-col gap-1">
-                <span className="text-[10px] text-cyan-600 dark:text-cyan-400 font-bold uppercase">APEX LABS INITIATIVE</span>
+                <span className="text-[10px] text-cyan-600 dark:text-cyan-400 font-bold uppercase">ZYPHORA CREATIONS</span>
                 <a
-                  href="https://www.instagram.com/apex_.labs?igsi=MXF3bXpvYTExemxpaA=="
+                  href="https://www.instagram.com/zyphora_creations?igsi=MXF3bXpvYTExemxpaA=="
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-900 dark:text-white font-bold hover:text-pink-500 flex items-center gap-1.5 transition-colors"
                 >
                   <Icons.Instagram className="w-3.5 h-3.5 text-pink-500" />
-                  <span>@apex_.labs</span>
+                  <span>@zyphora_creations</span>
                 </a>
               </div>
             </div>
@@ -159,7 +159,7 @@ export default function ApexLabsPage() {
               READY TO BRING YOUR PROJECT TO LIFE?
             </h3>
             <p className="text-sm text-slate-600 dark:text-neutral-300 font-light max-w-lg">
-              Whether you need a cutting-edge web product, a custom AI chatbot, or end-to-end digital solutions, Apex Labs delivers with engineering precision.
+              Whether you need a cutting-edge web product, a custom AI chatbot, or end-to-end digital solutions, Zyphora Creations delivers with care and engineering precision.
             </p>
           </div>
 

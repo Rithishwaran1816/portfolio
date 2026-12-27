@@ -10,12 +10,12 @@ import Link from "next/link";
 export const metadata = {
   title: "ABOUT — Rithishwaran | Curious. Building. Evolving.",
   description:
-    "Learn about Rithishwaran: Technology Builder, Founder of Apex Labs, AI & LLM Explorer, and Full Stack Engineer.",
+    "Learn about Rithishwaran: Technology Builder, Founder of Zyphora Creations, AI & LLM Explorer, and Full Stack Engineer.",
 };
 
 export default function AboutPage() {
   const pillars = [
-    { title: "FOUNDER — APEX LABS", desc: "Leading a digital initiative transforming ideas into production websites, chatbots, and ML tools.", icon: <Rocket className="w-5 h-5 text-cyan-400" /> },
+    { title: "FOUNDER — ZYPHORA CREATIONS", desc: "Leading a digital initiative transforming ideas into production websites, chatbots, and ML tools.", icon: <Rocket className="w-5 h-5 text-cyan-400" /> },
     { title: "TECHNOLOGY BUILDER", desc: "Engineering end-to-end full stack products with modern Next.js, React, Node.js, and Flutter.", icon: <Code className="w-5 h-5 text-violet-400" /> },
     { title: "AI & LLM EXPLORER", desc: "Deconstructing transformers, attention matrices, and autoregressive architectures from first principles.", icon: <Cpu className="w-5 h-5 text-pink-400" /> },
     { title: "DATA & PRODUCT ENTHUSIAST", desc: "Extracting actionable truth through statistical analysis, Pandas/NumPy modeling, and GIS telemetry.", icon: <Database className="w-5 h-5 text-emerald-400" /> },
@@ -130,7 +130,7 @@ export default function AboutPage() {
               JOURNEY TIMELINE
             </h2>
             <p className="text-xs text-slate-500 dark:text-neutral-400 font-mono">
-              From early programming exploration to building custom LLMs and founding Apex Labs.
+              From early programming exploration to building intelligent systems and founding Zyphora Creations.
             </p>
           </div>
 

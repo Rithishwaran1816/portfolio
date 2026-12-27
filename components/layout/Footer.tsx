@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
               className="px-6 py-3.5 rounded-xl bg-white dark:bg-[#141414] border border-cyan-300 dark:border-cyan-500/30 text-cyan-700 dark:text-cyan-300 font-mono text-xs uppercase tracking-wider hover:bg-cyan-50 dark:hover:bg-cyan-950/30 hover:border-cyan-400 transition-all flex items-center gap-2 font-bold shadow-sm"
             >
               <Sparkles className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
-              <span>EXPLORE APEX LABS</span>
+              <span>EXPLORE ZYPHORA CREATIONS</span>
             </Link>
           </div>
         </div>
@@ -109,18 +109,18 @@ export const Footer: React.FC = () => {
                   onClick={() => sound.playClick()}
                   className="text-cyan-600 dark:text-cyan-400 hover:text-cyan-800 dark:hover:text-cyan-300 transition-colors flex items-center gap-1 font-bold"
                 >
-                  <span>APEX LABS</span>
+                  <span>ZYPHORA CREATIONS</span>
                   <Sparkles className="w-3 h-3" />
                 </Link>
               </li>
               <li>
                 <a
-                  href="https://www.instagram.com/apex_.labs?igsi=MXF3bXpvYTExemxpaA=="
+                  href="https://www.instagram.com/zyphora_creations/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-600 dark:text-neutral-400 hover:text-slate-900 dark:hover:text-white transition-colors flex items-center gap-1"
                 >
-                  <span>APEX INSTAGRAM</span>
+                  <span>ZYPHORA INSTAGRAM</span>
                   <ArrowUpRight className="w-3 h-3 text-slate-400 dark:text-neutral-500" />
                 </a>
               </li>

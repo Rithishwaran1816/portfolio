@@ -12,10 +12,10 @@ import { FloatingApexContact } from "@/components/layout/FloatingApexContact";
 export const metadata: Metadata = {
   title: "RITHISHWARAN — DIGITAL UNIVERSE | AI, LLMs & Full Stack Engineering",
   description:
-    "Explore the digital laboratory of Rithishwaran. Featuring Building My Own LLM, AgriTrust, AquaGuard, Mentoring Platform, Tech Universe, and Apex Labs.",
+    "Explore the digital laboratory of Rithishwaran. Featuring Building My Own LLM, AgriTrust, AquaGuard, Mentoring Platform, Tech Universe, and Zyphora Creations.",
   keywords: [
     "Rithishwaran",
-    "Apex Labs",
+    "Zyphora Creations",
     "Building My Own LLM",
     "Artificial Intelligence",
     "Transformer Architecture",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "RITHISHWARAN — DIGITAL UNIVERSE",
     description:
-      "A world-class digital laboratory experience. AI, Large Language Models, Full Stack Engineering, and Founder of Apex Labs.",
+      "A world-class digital laboratory experience. AI, Large Language Models, Full Stack Engineering, and Founder of Zyphora Creations.",
     type: "website",
     locale: "en_US",
   },
@@ -89,7 +89,7 @@ export default function RootLayout({
           {/* Personal Floating Contact System */}
           <FloatingPersonalContact />
 
-          {/* Apex Labs Floating Widget */}
+          {/* Zyphora Creations Floating Widget */}
           <FloatingApexContact />
 
           {/* Cinematic Footer */}
