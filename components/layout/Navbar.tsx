@@ -13,6 +13,7 @@ const NAV_ITEMS = [
   { label: "WORK", href: "/#work" },
   { label: "LLM LAB", href: "/llm-lab", badge: "01" },
   { label: "TECH", href: "/#tech" },
+  { label: "SKILLS", href: "/skills" },
   { label: "ABOUT", href: "/about" },
   { label: "ZYPHORA", href: "/apex-labs", highlight: true },
   { label: "CONTACT", href: "/contact" },
