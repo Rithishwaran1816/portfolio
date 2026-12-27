@@ -168,6 +168,11 @@ export const HeroNeuralCore: React.FC = () => {
       attributeFilter: ["class"],
     });
 
+    // Respect reduced-motion preferences and avoid rendering while off-screen.
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let isInView = true;
+    let isPageVisible = !document.hidden;
+
     // Mouse tracking
     let targetRotationX = 0;
     let targetRotationY = 0;
@@ -181,7 +186,7 @@ export const HeroNeuralCore: React.FC = () => {
       targetRotationX = -mouseY * 0.8;
     };
 
-    window.addEventListener("mousemove", onPointerMove);
+    if (!prefersReducedMotion) window.addEventListener("mousemove", onPointerMove);
 
     // Resize Handler
     const onResize = () => {
@@ -195,10 +200,16 @@ export const HeroNeuralCore: React.FC = () => {
     window.addEventListener("resize", onResize);
 
     // Animation Loop
-    let animationFrameId: number;
+    let animationFrameId = 0;
     let clock = new THREE.Clock();
 
+    const stopAnimation = () => {
+      if (animationFrameId) cancelAnimationFrame(animationFrameId);
+      animationFrameId = 0;
+    };
+
     const animate = () => {
+      if (prefersReducedMotion || !isInView || !isPageVisible) return;
       animationFrameId = requestAnimationFrame(animate);
       const elapsedTime = clock.getElapsedTime();
 
@@ -215,10 +226,30 @@ export const HeroNeuralCore: React.FC = () => {
       renderer.render(scene, camera);
     };
 
-    animate();
+    const intersectionObserver = typeof IntersectionObserver !== "undefined"
+      ? new IntersectionObserver(([entry]) => {
+          isInView = entry.isIntersecting;
+          if (isInView && isPageVisible && !prefersReducedMotion && !animationFrameId) animate();
+          else if (!isInView) stopAnimation();
+        }, { threshold: 0.05 })
+      : null;
+    intersectionObserver?.observe(container);
+
+    const onVisibilityChange = () => {
+      isPageVisible = !document.hidden;
+      if (isPageVisible && isInView && !prefersReducedMotion && !animationFrameId) animate();
+      else if (!isPageVisible) stopAnimation();
+    };
+    document.addEventListener("visibilitychange", onVisibilityChange);
+
+    if (prefersReducedMotion) renderer.render(scene, camera);
+    else if (isPageVisible) animate();
 
     return () => {
       observer.disconnect();
+      intersectionObserver?.disconnect();
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      stopAnimation();
       window.removeEventListener("mousemove", onPointerMove);
       window.removeEventListener("resize", onResize);
       cancelAnimationFrame(animationFrameId);
