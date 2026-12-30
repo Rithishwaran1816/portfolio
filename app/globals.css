@@ -165,3 +165,80 @@ html.light .bg-grid-pattern {
 .animate-pulse-slow {
   animation: pulseSlow 4s ease-in-out infinite;
 }
+
+
+/* Premium editorial portfolio foundation */
+.portfolio-hero {
+  color: #fff6ef;
+  background:
+    radial-gradient(ellipse at 72% 42%, rgba(118, 47, 70, 0.13), transparent 38%),
+    linear-gradient(135deg, #100d10 0%, #0b0a0c 52%, #120d10 100%);
+}
+
+.portfolio-hero__grain {
+  opacity: 0.12;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+.editorial-italic {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.055em;
+}
+
+.portfolio-cta {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  border-radius: 999px;
+  padding: 0.8rem 1.25rem;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.035em;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.portfolio-cta:hover {
+  transform: translateY(-2px);
+}
+
+.portfolio-cta:focus-visible {
+  outline: 2px solid #e4c99d;
+  outline-offset: 4px;
+}
+
+.portfolio-cta--primary {
+  color: #1b1215;
+  background: #d8b77e;
+  border: 1px solid #d8b77e;
+}
+
+.portfolio-cta--primary:hover {
+  background: #ebd2a7;
+  border-color: #ebd2a7;
+}
+
+.portfolio-cta--secondary {
+  color: #f3e9e2;
+  background: rgba(255, 246, 239, 0.035);
+  border: 1px solid rgba(255, 246, 239, 0.2);
+}
+
+.portfolio-cta--secondary:hover {
+  color: #e4c99d;
+  border-color: rgba(216, 183, 126, 0.55);
+  background: rgba(216, 183, 126, 0.07);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-cta {
+    transition: none;
+  }
+  .portfolio-cta:hover {
+    transform: none;
+  }
+}
